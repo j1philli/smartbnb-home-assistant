@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "CallServicePayload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "entity_id",
+    "action"
+  ],
+  "properties": {
+    "entity_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "expires_at": {
+      "type": "string",
+      "maxLength": 40,
+      "description": "ISO 8601 time after which Home Assistant must refuse the command instead of running it late"
+    }
+  }
+}

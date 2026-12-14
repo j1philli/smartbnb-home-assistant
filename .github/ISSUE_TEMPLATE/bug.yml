@@ -1,0 +1,29 @@
+name: Report a bridge problem
+description: Report a problem with the SmartBNB Home Assistant integration.
+body:
+  - type: markdown
+    attributes:
+      value: Please remove pairing codes, calendar links, guest details, tokens and door codes from reports and screenshots.
+  - type: input
+    id: versions
+    attributes:
+      label: Home Assistant and SmartBNB integration versions
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation method
+      options:
+        - Marketplace
+        - HACS
+        - Manual
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the expected result and what happened instead.
+    validations:
+      required: true

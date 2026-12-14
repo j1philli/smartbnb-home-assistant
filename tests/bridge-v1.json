@@ -1,0 +1,17 @@
+[
+  {"schema":"bridge/BridgePairRequest.json","message":{"pairing_code":"123456"}},
+  {"schema":"bridge/BridgePairResponse.json","message":{"listingId":"lake","bridgeToken":"fixture"}},
+  {"schema":"bridge/BridgeConfigResponse.json","message":{"listing_id":"lake","listing_name":"Lake House","entity_whitelist":["light.dock"]}},
+  {"schema":"bridge/CloudToHaSetWhitelist.json","message":{"type":"set_whitelist","payload":["light.dock","climate.cabin"]}},
+  {"schema":"bridge/CloudToHaSetWhitelist.json","message":{"type":"set_whitelist","payload":[]}},
+  {"schema":"bridge/CloudToHaSyncDevices.json","message":{"type":"sync_devices"}},
+  {"schema":"bridge/CloudToHaSetStays.json","message":{"type":"set_stays","payload":[{"checkin":"2027-05-01T16:00:00.000Z","checkout":"2027-05-03T11:00:00.000Z","code":"2468"}]}},
+  {"schema":"bridge/CloudToHaSetStays.json","message":{"type":"set_stays","payload":[]}},
+  {"schema":"bridge/CloudToHaCallService.json","message":{"type":"call_service","id":"a","payload":{"entity_id":"light.dock","action":"turn_on"}}},
+  {"schema":"bridge/CloudToHaCallService.json","message":{"type":"call_service","id":"b","payload":{"entity_id":"climate.cabin","action":"set_temperature","data":{"temperature":71.5},"expires_at":"2027-05-02T06:00:00.000Z"}}},
+  {"schema":"bridge/HaToCloudDevices.json","message":{"type":"devices","payload":[{"entity_id":"light.dock","domain":"light","friendly_name":"Dock","state":"on","attributes":{"brightness":128}}]}},
+  {"schema":"bridge/HaToCloudDevices.json","message":{"type":"devices","keypad_codes":true,"payload":[]}},
+  {"schema":"bridge/HaToCloudResponse.json","message":{"type":"response","id":"a","payload":{"success":true,"state":"on"}}},
+  {"schema":"bridge/HaToCloudError.json","message":{"type":"error","id":"b","payload":"Device not found"}},
+  {"schema":"bridge/HaToCloudErrorReport.json","message":{"type":"error_report","payload":{"message":"Example","traceback":"Fixture","version":"0.3.0"}}}
+]

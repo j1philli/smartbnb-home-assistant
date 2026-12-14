@@ -1,0 +1,14 @@
+{
+  "domain": "smartbnb",
+  "name": "SmartBNB",
+  "categories": ["other_ecosystems"],
+  "codeowners": ["@j1philli"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/j1philli/smartbnb-home-assistant#readme",
+  "integration_type": "service",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/j1philli/smartbnb-home-assistant/issues",
+  "requirements": ["jsonschema==4.26.0"],
+  "version": "0.4.0"
+}

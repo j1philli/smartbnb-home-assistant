@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "BridgeConfigResponse",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "listing_id",
+    "listing_name",
+    "entity_whitelist"
+  ],
+  "properties": {
+    "listing_id": {
+      "type": "string"
+    },
+    "listing_name": {
+      "type": "string"
+    },
+    "entity_whitelist": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

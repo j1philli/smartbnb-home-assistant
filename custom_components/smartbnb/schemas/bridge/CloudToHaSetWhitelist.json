@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "CloudToHaSetWhitelist",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["type", "payload"],
+  "properties": {
+    "type": { "const": "set_whitelist" },
+    "payload": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

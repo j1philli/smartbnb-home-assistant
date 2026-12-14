@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "CloudToHaSetStays",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "payload"
+  ],
+  "description": "The current and upcoming stays, so Home Assistant can set and clear lock keypad codes on schedule even when the cloud is unreachable. Replaces any earlier list.",
+  "properties": {
+    "type": {
+      "const": "set_stays"
+    },
+    "payload": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "checkin",
+          "checkout",
+          "code"
+        ],
+        "properties": {
+          "checkin": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "checkout": {
+            "type": "string",
+            "maxLength": 40
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^[0-9]{4,8}$"
+          }
+        }
+      }
+    }
+  }
+}

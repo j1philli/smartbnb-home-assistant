@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "HaToCloudDevices",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "payload"
+  ],
+  "properties": {
+    "type": {
+      "const": "devices"
+    },
+    "payload": {
+      "type": "array",
+      "items": {
+        "$ref": "../api/DeviceState.json"
+      }
+    },
+    "keypad_codes": {
+      "type": "boolean",
+      "description": "true when the host set Home Assistant to put a keypad code on their locks for each stay"
+    }
+  }
+}

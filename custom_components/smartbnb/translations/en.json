@@ -1,0 +1,62 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect SmartBNB bridge",
+        "description": "Pair this Home Assistant instance with your SmartBNB property using a pairing code from the host dashboard.",
+        "data": {
+          "cloud_url": "SmartBNB API URL",
+          "pairing_code": "Pairing code"
+        }
+      },
+      "devices": {
+        "title": "Choose devices to share",
+        "description": "Pick the devices SmartBNB may see and control. SmartBNB never sees anything you don't pick here, and if you pick nothing, nothing is shared. You choose which of these each guest gets in the SmartBNB host console. To share door locks, turn on locks later under Configure.",
+        "data": {
+          "guest_entities": "Devices SmartBNB can see and control"
+        },
+        "data_description": {
+          "guest_entities": "Lights, switches, climate, covers, scenes and fans. Leave empty to share nothing."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the SmartBNB API.",
+      "invalid_pairing_code": "Invalid or expired pairing code.",
+      "unknown": "Unexpected error during pairing."
+    },
+    "abort": {
+      "already_configured": "This home was already paired. SmartBNB has refreshed its connection and kept your device settings."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "SmartBNB bridge options",
+        "description": "Control which device types this bridge can expose to SmartBNB. Enabling door locks lets guests unlock shared doors during their stay. On the next page you pick the devices to share.",
+        "data": {
+          "allow_locks": "Let guests lock and unlock shared door locks",
+          "report_errors": "Send error reports to SmartBNB"
+        },
+        "data_description": {
+          "allow_locks": "Warning: when enabled, guests with an active stay link can lock and unlock any door locks you pick on the next page and share in SmartBNB during their stay. Turning this off stops sharing locks and stops keypad codes.",
+          "report_errors": "Off by default. When on, unexpected errors in this integration are sent to SmartBNB with the integration version and a shortened stack trace, with tokens and URL query strings removed. At most 10 an hour."
+        }
+      },
+      "devices": {
+        "title": "Choose devices to share",
+        "description": "Pick the devices SmartBNB may see and control. SmartBNB never sees anything you don't pick here, and if you pick nothing, nothing is shared. You choose which of these each guest gets in the SmartBNB host console.",
+        "data": {
+          "guest_entities": "Devices SmartBNB can see and control",
+          "keypad_locks": "Locks that get a keypad code for each stay",
+          "keypad_slot": "Lock user code slot for guest codes"
+        },
+        "data_description": {
+          "guest_entities": "Leave empty to share nothing. Locks are only listed when locks are turned on.",
+          "keypad_locks": "Home Assistant sets each stay's code at check-in and clears it at checkout, even if the internet is down. Z-Wave JS locks are set directly; for other locks, automate the smartbnb_keypad_code event.",
+          "keypad_slot": "The user code slot SmartBNB owns on these locks (1-250). Anything you store in this slot will be overwritten."
+        }
+      }
+    }
+  }
+}

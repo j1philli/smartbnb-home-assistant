@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "DeviceActionResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["success", "state"],
+  "properties": {
+    "success": { "type": "boolean" },
+    "state": { "type": "string" }
+  }
+}

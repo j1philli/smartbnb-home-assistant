@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "HaToCloudErrorReport",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "payload"
+  ],
+  "description": "An unexpected error inside the SmartBNB integration, sent only when the host turned on error reporting in Home Assistant.",
+  "properties": {
+    "type": {
+      "const": "error_report"
+    },
+    "payload": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "message"
+      ],
+      "properties": {
+        "message": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "traceback": {
+          "type": "string",
+          "maxLength": 16000
+        },
+        "version": {
+          "type": "string",
+          "maxLength": 32
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "api/DeviceState.json": "1a9bb664f794797b13952bd60af41a16bf8fc2aec042c3674812704794df6c63",
+  "bridge/BridgeConfigResponse.json": "e3e3322d3151330da2ede20cf7462b8f62052430febed996345382a0c512b9b7",
+  "bridge/BridgePairRequest.json": "7bee49c3f7a17f240a65687f36b2794f5b5b5d616b6fff121475dc88a018be6a",
+  "bridge/BridgePairResponse.json": "65642d7a1b80346cb81bfac0a9e51ddffbdfbed2bd14b319041e14eda61cf80f",
+  "bridge/CallServicePayload.json": "e9ebd144c1dc24b7980fa199c3fd437e9026e743568baf70843704aa5582a27b",
+  "bridge/CloudToHaCallService.json": "cf38e55e29ee5e0e45d250156f0017cea11d4a83ab1c23aee6bd61407b93291e",
+  "bridge/CloudToHaSetStays.json": "bd96d1cf8b906fdda0e34522262572b308148c3f7945573166cc9377d7f1ca9a",
+  "bridge/CloudToHaSetWhitelist.json": "4aec3f044cbbd49dcfa5d667e4ffc5eea4f90a5bea756cb1c2d5cbd1b21bb338",
+  "bridge/CloudToHaSyncDevices.json": "5951b5842715e42db7309747d4f09870da351adbd693245e6894af8ef53c0db8",
+  "bridge/DeviceActionResult.json": "b9bce68f4ca4f1ce81436ee2a01344545e2b335147984a2b7a51a036ff54206a",
+  "bridge/HaToCloudDevices.json": "1e3a118c69932eb3b7071ec63d9170202da48b62cf4357dd5492e9f633e4156f",
+  "bridge/HaToCloudError.json": "0f2ba806a6ff5e6ea622dce30abe572d7197596c2f37f1872c7e5054dcdd0ad9",
+  "bridge/HaToCloudErrorReport.json": "5a124b2a42d999f068cc4a17ec5d46f9e8a2fa92dba86f52e39979ab4bd6b73c",
+  "bridge/HaToCloudResponse.json": "147d4403921eb8ceceb9bc452841d29ce569786bcbdf12fb3bb4e78b575807cb"
+}

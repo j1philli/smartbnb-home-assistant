@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "BridgePairResponse",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "listingId",
+    "bridgeToken"
+  ],
+  "properties": {
+    "listingId": {
+      "type": "string"
+    },
+    "bridgeToken": {
+      "type": "string"
+    }
+  }
+}
