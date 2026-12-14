@@ -10,7 +10,7 @@ Give guests a web page for the lights, switches, fans, blinds, scenes and climat
 
 ## Before you start
 
-Create a [SmartBNB listing](https://smartbnb.app/host/listings) and connect its Airbnb calendar. You need administrator access to Home Assistant and an internet connection. The bridge is MIT licensed. The [hosted service](https://smartbnb.app/#pricing) includes a 30-day card-free trial from the first pairing on your account. After that, each listing costs USD 20 per month or USD 200 per year.
+Create a [SmartBNB listing](https://smartbnb.app/host/listings) and connect its Airbnb calendar. You need administrator access to Home Assistant and an internet connection. The bridge is MIT licensed. The [hosted service](https://smartbnb.app/#pricing) includes a 30-day card-free trial from the first pairing on your account.
 
 <!-- ha-marketplace:exclude-start -->
 ## Install
